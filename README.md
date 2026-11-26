@@ -1,7 +1,7 @@
 # homebrew-sciart
 
-Homebrew tap for [sciart](https://github.com/nilesh-patil/sciart), real-time generative
-science and astronomy art in the terminal.
+Homebrew tap for [sciart](https://github.com/nilesh-patil/sciart): real-time generative
+science art for the terminal (physics, chemistry, biology, Earth and space).
 
 ```sh
 brew install nilesh-patil/sciart/sciart
